@@ -267,7 +267,7 @@
     {
       "id": "20261129-0600-8d392",
       "date": "2026-11-29",
-      "status": "approved",
+      "status": "published",
       "title": "Can One Scan Find Every Problem? Scan Myths Explained",
       "topic": "Myth: a scan can find every problem",
       "category": "safety_and_myths",
@@ -290,7 +290,9 @@
           "scan explained",
           "medical education"
         ]
-      }
+      },
+      "video_id": "7JZPKEgN5BY",
+      "url": "https://youtube.com/shorts/7JZPKEgN5BY"
     }
   ],
   "tg_offset": 10116798
