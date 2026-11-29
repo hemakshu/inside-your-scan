@@ -267,7 +267,7 @@
     {
       "id": "20261129-0600-8d392",
       "date": "2026-11-29",
-      "status": "pending",
+      "status": "approved",
       "title": "Can One Scan Find Every Problem? Scan Myths Explained",
       "topic": "Myth: a scan can find every problem",
       "category": "safety_and_myths",
@@ -293,5 +293,5 @@
       }
     }
   ],
-  "tg_offset": 10116772
+  "tg_offset": 10116798
 }
