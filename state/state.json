@@ -297,7 +297,7 @@
     {
       "id": "20261130-0603-b33c8",
       "date": "2026-11-30",
-      "status": "pending",
+      "status": "approved",
       "title": "What 'Fatty Liver' on Your Ultrasound Report Means",
       "topic": "What 'fatty liver' on your scan really means",
       "category": "report_words",
@@ -324,5 +324,5 @@
       }
     }
   ],
-  "tg_offset": 10116798
+  "tg_offset": 10116803
 }
