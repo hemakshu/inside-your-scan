@@ -44,6 +44,22 @@ def telegram():
 step("Telegram", telegram)
 
 
+def telegram_delivery():
+    tg = TG()
+    w = requests.get(f"https://api.telegram.org/bot{tg.token}/getWebhookInfo", timeout=30).json().get("result", {})
+    peek = requests.get(f"https://api.telegram.org/bot{tg.token}/getUpdates",
+                        params={"timeout": 0, "limit": 100}, timeout=30).json()
+    info = (f"webhook='{w.get('url') or 'none'}', pending={w.get('pending_update_count')}, "
+            f"last_error='{w.get('last_error_message') or 'none'}', getUpdates ok={peek.get('ok')} "
+            f"({peek.get('description') or str(len(peek.get('result', []))) + ' waiting'})")
+    if w.get("url"):
+        raise RuntimeError("a webhook is set, so taps go to another service instead of this bot: " + info)
+    return info
+
+
+step("Telegram delivery", telegram_delivery)
+
+
 def youtube():
     from src.youtube import YT
     return f"signed in to channel '{YT(cfg).channel()}'"
