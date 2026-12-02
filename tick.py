@@ -40,6 +40,15 @@ def read_telegram(tg, st):
     by_id = {d["id"]: d for d in st.get("drafts", [])}
     for u in ups:
         st["tg_offset"] = u["update_id"] + 1
+        src = (u.get("callback_query") or {}).get("message") or u.get("message") or u.get("edited_message") or {}
+        cid = str((src.get("chat") or {}).get("id", ""))
+        if cid != tg.chat:
+            frm = (u.get("callback_query") or u.get("message") or {}).get("from", {})
+            st.setdefault("ignored_updates", []).append(
+                {"update": u["update_id"], "chat": cid, "chat_type": (src.get("chat") or {}).get("type"),
+                 "from": frm.get("id"), "name": frm.get("first_name"), "kind": [k for k in u if k != "update_id"]})
+            st["ignored_updates"] = st["ignored_updates"][-15:]
+            log(f"🚫 Ignored an update from chat {cid} (expected {tg.chat})")
         cq = u.get("callback_query")
         if cq:
             if str(cq["message"]["chat"]["id"]) != tg.chat:
