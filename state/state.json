@@ -387,7 +387,7 @@
     {
       "id": "20261203-0605-d9a03",
       "date": "2026-12-03",
-      "status": "approved",
+      "status": "published",
       "title": "Why You Hold Your Breath During a CT Scan or X-ray",
       "topic": "Why you hold your breath during scans",
       "category": "scan_day",
@@ -410,7 +410,9 @@
           "scan explained",
           "medical education"
         ]
-      }
+      },
+      "video_id": "jNOOHZTH0rM",
+      "url": "https://youtube.com/shorts/jNOOHZTH0rM"
     }
   ],
   "tg_offset": 10116821
