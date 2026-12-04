@@ -417,7 +417,7 @@
     {
       "id": "20261204-0603-b06c2",
       "date": "2026-12-04",
-      "status": "pending",
+      "status": "published",
       "title": "Spine MRI Explained: Bones, Discs and Spinal Cord",
       "topic": "Your spine on MRI: bones, discs and the cord",
       "category": "body_tour",
@@ -440,8 +440,10 @@
           "scan explained",
           "medical education"
         ]
-      }
+      },
+      "video_id": "eh-OyRueEQQ",
+      "url": "https://youtube.com/shorts/eh-OyRueEQQ"
     }
   ],
-  "tg_offset": 10116821
+  "tg_offset": 10116826
 }
