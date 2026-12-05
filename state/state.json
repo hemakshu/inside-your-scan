@@ -447,7 +447,7 @@
     {
       "id": "20261205-0602-481d3",
       "date": "2026-12-05",
-      "status": "pending",
+      "status": "published",
       "title": "Enlarged Prostate on Ultrasound: What Size Really Means",
       "topic": "Prostate size on ultrasound: what it does and doesn't tell you",
       "category": "common_findings",
@@ -469,8 +469,10 @@
           "scan explained",
           "medical education"
         ]
-      }
+      },
+      "video_id": "ILA1Wi0K8iU",
+      "url": "https://youtube.com/shorts/ILA1Wi0K8iU"
     }
   ],
-  "tg_offset": 10116826
+  "tg_offset": 10116836
 }
