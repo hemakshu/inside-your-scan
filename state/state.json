@@ -476,7 +476,7 @@
     {
       "id": "20261206-0601-1e500",
       "date": "2026-12-06",
-      "status": "approved",
+      "status": "published",
       "title": "How Long Does a CT Scan Take? Does It Hurt?",
       "topic": "How long does a CT scan take, and does it hurt?",
       "category": "scan_day",
@@ -498,7 +498,9 @@
           "scan explained",
           "medical education"
         ]
-      }
+      },
+      "video_id": "iUY1oKYX5_c",
+      "url": "https://youtube.com/shorts/iUY1oKYX5_c"
     }
   ],
   "tg_offset": 10116854
