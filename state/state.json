@@ -476,7 +476,7 @@
     {
       "id": "20261206-0601-1e500",
       "date": "2026-12-06",
-      "status": "pending",
+      "status": "approved",
       "title": "How Long Does a CT Scan Take? Does It Hurt?",
       "topic": "How long does a CT scan take, and does it hurt?",
       "category": "scan_day",
@@ -501,5 +501,5 @@
       }
     }
   ],
-  "tg_offset": 10116836
+  "tg_offset": 10116854
 }
