@@ -505,7 +505,7 @@
     {
       "id": "20261207-0602-a10ca",
       "date": "2026-12-07",
-      "status": "pending",
+      "status": "published",
       "title": "Thyroid Ultrasound Explained: What Your Scan Shows",
       "topic": "Your thyroid: the butterfly in your neck",
       "category": "body_tour",
@@ -527,8 +527,10 @@
           "scan explained",
           "medical education"
         ]
-      }
+      },
+      "video_id": "i2Cl6Yjn6xE",
+      "url": "https://youtube.com/shorts/i2Cl6Yjn6xE"
     }
   ],
-  "tg_offset": 10116854
+  "tg_offset": 10116875
 }
