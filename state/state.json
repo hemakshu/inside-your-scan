@@ -534,7 +534,7 @@
     {
       "id": "20261208-0605-bc055",
       "date": "2026-12-08",
-      "status": "approved",
+      "status": "published",
       "title": "Contrast Dye Allergy: What to Tell Your Doctor Before a Scan",
       "topic": "Contrast dye allergy: what to tell your doctor",
       "category": "safety_and_myths",
@@ -557,7 +557,9 @@
           "scan explained",
           "medical education"
         ]
-      }
+      },
+      "video_id": "tLw4BxNOyHA",
+      "url": "https://youtube.com/shorts/tLw4BxNOyHA"
     }
   ],
   "tg_offset": 10116887
