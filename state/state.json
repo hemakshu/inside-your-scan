@@ -564,7 +564,7 @@
     {
       "id": "20261209-0603-5aa37",
       "date": "2026-12-09",
-      "status": "pending",
+      "status": "approved",
       "title": "Knee Pain: Why Doctors Order an MRI After a Normal X-ray",
       "topic": "Why knee pain often needs an MRI, not an X-ray",
       "category": "which_scan",
@@ -590,5 +590,5 @@
       }
     }
   ],
-  "tg_offset": 10116887
+  "tg_offset": 10116898
 }
