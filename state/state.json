@@ -594,7 +594,7 @@
     {
       "id": "20261210-0601-0859b",
       "date": "2026-12-10",
-      "status": "approved",
+      "status": "published",
       "title": "Why You Fast Before an Abdominal Ultrasound",
       "topic": "Why you fast before an abdominal ultrasound",
       "category": "scan_day",
@@ -616,7 +616,9 @@
           "scan explained",
           "medical education"
         ]
-      }
+      },
+      "video_id": "dmUmeKO3nWY",
+      "url": "https://youtube.com/shorts/dmUmeKO3nWY"
     }
   ],
   "tg_offset": 10116913
