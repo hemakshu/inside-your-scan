@@ -594,7 +594,7 @@
     {
       "id": "20261210-0601-0859b",
       "date": "2026-12-10",
-      "status": "pending",
+      "status": "approved",
       "title": "Why You Fast Before an Abdominal Ultrasound",
       "topic": "Why you fast before an abdominal ultrasound",
       "category": "scan_day",
@@ -619,5 +619,5 @@
       }
     }
   ],
-  "tg_offset": 10116898
+  "tg_offset": 10116913
 }
