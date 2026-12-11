@@ -650,5 +650,27 @@
       "url": "https://youtube.com/shorts/v4rFlf2O5pA"
     }
   ],
-  "tg_offset": 10116929
+  "tg_offset": 10116931,
+  "ignored_updates": [
+    {
+      "update": 10116929,
+      "chat": "8144223398",
+      "chat_type": "private",
+      "from": 8144223398,
+      "name": "-",
+      "kind": [
+        "message"
+      ]
+    },
+    {
+      "update": 10116930,
+      "chat": "8144223398",
+      "chat_type": "private",
+      "from": 8144223398,
+      "name": "-",
+      "kind": [
+        "message"
+      ]
+    }
+  ]
 }
