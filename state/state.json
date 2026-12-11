@@ -623,7 +623,7 @@
     {
       "id": "20261211-0605-4bd07",
       "date": "2026-12-11",
-      "status": "pending",
+      "status": "approved",
       "title": "Gallstones on Ultrasound: Why You See a Bright Spot and Shadow",
       "topic": "Gallbladder stones on ultrasound: the bright spot and its shadow",
       "category": "common_findings",
@@ -648,5 +648,5 @@
       }
     }
   ],
-  "tg_offset": 10116913
+  "tg_offset": 10116929
 }
