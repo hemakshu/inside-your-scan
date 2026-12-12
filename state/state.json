@@ -652,7 +652,7 @@
     {
       "id": "20261212-0603-c61f5",
       "date": "2026-12-12",
-      "status": "pending",
+      "status": "published",
       "title": "Why Some CT and MRI Scans Need Contrast Dye Explained",
       "topic": "Why some scans need contrast dye",
       "category": "which_scan",
@@ -674,10 +674,12 @@
           "scan explained",
           "medical education"
         ]
-      }
+      },
+      "video_id": "u2rZI_hd8f0",
+      "url": "https://youtube.com/shorts/u2rZI_hd8f0"
     }
   ],
-  "tg_offset": 10116931,
+  "tg_offset": 10116936,
   "ignored_updates": [
     {
       "update": 10116929,
